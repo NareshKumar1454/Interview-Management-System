@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign In - Interview Management System</title>
+  <link rel="stylesheet" href="css/signin.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="signin-page">
+    <div class="signin-inner container">
+      <div class="left">
+        <div class="illu">
+          <img src="images\signinimage.png" alt="illustration">
+        </div>
+        <h2>Streamline Your Hiring Process</h2>
+        <p>Join thousands of companies using our Interview Management System to find the best talent.</p>
+      </div>
+      <div class="right">
+        <div class="card">
+          <div class="logo">IMS</div>
+          <h3>Welcome Back</h3>
+          <p class="sub">Sign in to your account to continue</p>
+
+          <form class="signin-form">
+            <label class="field">
+              <span>Login as</span>
+              <select>
+                <option>Candidate</option>
+                <option>Interviewer</option>
+                <option>Admin</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Email Address</span>
+              <input type="email" placeholder="Enter your email">
+            </label>
+
+            <label class="field">
+              <span>Password</span>
+              <input type="password" placeholder="Enter your password">
+            </label>
+
+            <div class="row between">
+              <label class="checkbox"><input type="checkbox"> Remember me</label>
+              <a class="muted" href="#">Forgot Password?</a>
+            </div>
+
+            <button class="btn primary" type="button">Sign In</button>
+
+            <p class="foot">Don't have an account? <a href="signup.html">Sign up</a></p>
+          </form>
+
+          <div class="legal">© 2025 Interview Management System. All rights reserved.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/signin.js"></script>
+</body>
+</html>
